@@ -1,0 +1,10 @@
+/target/
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3
+*.pem
+*.key
+health-export*

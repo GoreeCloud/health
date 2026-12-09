@@ -2,10 +2,10 @@
 
 | Document control | Value |
 |---|---|
-| Internal document revision | rev.1 |
+| Internal document revision | rev.2 |
 | External document version | 1.0.0 (planning edition) |
-| Last edited | 2026-12-09T22:06:51+00:00 |
-| Status | Planning baseline; runtime unimplemented |
+| Last edited | 2026-12-09T22:13:16+00:00 |
+| Status | Development candidate; no product release |
 | Canonical location | GoreeCloud/health/docs/ROADMAP.md |
 
 
@@ -23,4 +23,4 @@ I will deliver in evidence-gated milestones; all dates and implementation commit
 | Wearables and TV | Supported watch clients and guided workout interfaces |
 | Release qualification | Independent security/privacy, accessibility, data integrity and regulatory review |
 
-No product release or runtime implementation is verified.
+Foundation increment: dependency-free core, synthetic CLI, regression tests and CI candidate. Full foundation acceptance and production implementation remain pending. No release.
